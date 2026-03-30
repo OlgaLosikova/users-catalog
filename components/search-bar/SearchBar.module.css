@@ -1,0 +1,17 @@
+.searchBar {
+    position: relative;
+    display: inline;
+}
+
+.cross {
+    position: absolute;
+    right: 8px;
+    top: 57%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+.input {
+    padding: 8px;
+    width: 300px;
+    margin-bottom: 16px;
+}
